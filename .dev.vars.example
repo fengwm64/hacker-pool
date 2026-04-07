@@ -1,0 +1,4 @@
+TOKEN=replace-me
+# 逗号分隔，例如：
+# ALLOWED_ORIGINS=https://example.com,https://admin.example.com
+# ALLOWED_HOSTS=mp.weixin.qq.com,example.com

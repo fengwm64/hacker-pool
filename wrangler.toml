@@ -1,0 +1,9 @@
+name = "hacker-pool"
+main = "src/index.js"
+compatibility_date = "2026-04-07"
+
+[vars]
+FOLLOW_REDIRECTS = "true"
+REQUEST_TIMEOUT_MS = "15000"
+MAX_BODY_BYTES = "1048576"
+BLOCK_PRIVATE_HOSTS = "true"
