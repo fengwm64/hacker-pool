@@ -7,3 +7,18 @@ FOLLOW_REDIRECTS = "true"
 REQUEST_TIMEOUT_MS = "15000"
 MAX_BODY_BYTES = "1048576"
 BLOCK_PRIVATE_HOSTS = "true"
+
+[[routes]]
+pattern = "hacker.102465.xyz"
+custom_domain = true
+
+[observability]
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+[observability.traces]
+enabled = true
+
+[placement]
+mode = "smart"
